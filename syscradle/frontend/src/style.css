@@ -1,0 +1,44 @@
+/* ================================================
+   SysCradle — Expanded CSS Variables
+   ================================================ */
+
+:root {
+  /* Core backgrounds */
+  --bg-dark: #0d1117;
+  --bg-terminal: #161b22;
+  --bg-surface: #1c2128;
+  --bg-overlay: #21262d;
+
+  /* Text */
+  --text-main: #c9d1d9;
+  --text-muted: #8b949e;
+  --text-bright: #f0f6fc;
+
+  /* UI chrome */
+  --accent: #58a6ff;
+  --border: #30363d;
+  --link: #58a6ff;
+  --topbar-bg: #0d1117;
+  --topbar-text: #c9d1d9;
+  --selection-bg: #264f78;
+  --selection-fg: #ffffff;
+
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  overflow: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}

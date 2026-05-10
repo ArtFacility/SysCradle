@@ -1,0 +1,8 @@
+# Ignore large built binaries
+*.AppImage
+
+# Ignore personal / draft documentation
+docs/Backend_Refactoring_Guidelines.md
+docs/Lessons Learned.md
+docs/SysCradle Design Doc.md
+docs/Terminal features.md

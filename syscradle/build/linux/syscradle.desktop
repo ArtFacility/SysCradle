@@ -1,0 +1,10 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=SysCradle
+Comment=Modern Terminal Emulator for Linux
+Exec=syscradle
+Icon=syscradle
+Terminal=false
+Categories=System;TerminalEmulator;Utility;
+Keywords=terminal;console;emulator;

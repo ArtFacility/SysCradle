@@ -1,0 +1,176 @@
+.bottom-bar {
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    background: var(--topbar-bg);
+    border-top: 1px solid var(--border);
+    user-select: none;
+    flex-shrink: 0;
+    gap: 4px;
+    font-size: 12px;
+    color: var(--text-muted);
+    position: relative;
+}
+
+.bottom-bar-left,
+.bottom-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+
+
+.bb-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 3px 8px;
+    border: none;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+    font-family: inherit;
+}
+
+.bb-btn:hover {
+    background: var(--bg-overlay);
+    color: var(--text-main);
+}
+
+.bb-btn:active {
+    transform: scale(0.96);
+}
+
+.bb-btn.disabled {
+    opacity: 0.35;
+    cursor: default;
+    pointer-events: none;
+}
+
+/* Sudo toggle */
+.bb-btn.sudo-off {
+    color: var(--text-muted);
+}
+
+.bb-btn.sudo-on {
+    color: #ff6b6b;
+    background: rgba(255, 107, 107, 0.1);
+    border: 1px solid rgba(255, 107, 107, 0.25);
+    text-shadow: 0 0 8px rgba(255, 107, 107, 0.4);
+}
+
+.bb-btn.sudo-on:hover {
+    background: rgba(255, 107, 107, 0.18);
+}
+
+.sudo-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #ff6b6b;
+    animation: sudo-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes sudo-pulse {
+    0%, 100% { opacity: 1; box-shadow: 0 0 4px rgba(255, 107, 107, 0.6); }
+    50% { opacity: 0.5; box-shadow: 0 0 8px rgba(255, 107, 107, 0.9); }
+}
+
+/* Shortcuts/tips overlay */
+.shortcuts-overlay {
+    position: absolute;
+    bottom: 36px;
+    right: 10px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    min-width: 280px;
+    max-width: 360px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    z-index: 200;
+    animation: overlay-slide-up 0.15s ease-out;
+}
+
+@keyframes overlay-slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.shortcuts-overlay h4 {
+    margin: 0 0 8px 0;
+    font-size: 12px;
+    color: var(--text-main);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.shortcut-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 0;
+    font-size: 12px;
+}
+
+.shortcut-row .label {
+    color: var(--text-muted);
+}
+
+.shortcut-row .keys {
+    display: flex;
+    gap: 3px;
+}
+
+.shortcut-key {
+    background: var(--bg-overlay);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 1px 6px;
+    font-size: 11px;
+    color: var(--text-main);
+    font-family: monospace;
+}
+
+.tip-section {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+}
+
+.tip-text {
+    font-size: 11px;
+    color: var(--accent);
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    line-height: 1.4;
+}
+
+.tip-text .tip-icon {
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+/* Separator */
+.bb-separator {
+    width: 1px;
+    height: 16px;
+    background: var(--border);
+    margin: 0 4px;
+}
