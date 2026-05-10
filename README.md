@@ -4,36 +4,21 @@ This app will slowly be built into a "Terminal for non-tech people" type of app,
 
 SysCradle is built with Go (Wails) and React, focusing on a premium user experience and retro-modern aesthetics.
 
-## Current Features (v0.2)
+## Core Features (v0.2)
 
+- **Multi-Tab Architecture**: Run concurrent, persistent background processes across multiple terminal tabs.
+- **Advanced Context Menus**: Seamless right-click file/folder selection and automated path insertion.
+- **Deep Theme & Effect Engine**: Build custom ANSI color palettes, load local fonts, and apply GPU-accelerated retro CRT effects (scanlines, flicker, glow).
 - **Floating Settings Panel**: A draggable, non-blocking interface to tweak your terminal in real-time.
-- **Advanced Theme Engine**:
-    - Build your own themes from scratch.
-    - Persistent storage (themes saved as JSON files).
-    - Import/Export themes via clipboard.
-    - Comes with presets like Dracula, Nord, and Catppuccin.
-- **Deep Color Customization**: 
-    - Full control over the terminal background, foreground, and cursor.
-    - Customizable 16-color ANSI palette.
-    - UI Chrome styling (top bar, borders, accent colors).
-- **CRT & Terminal Effects**: 
-    - GPU-accelerated CSS effects: Scanlines, Flicker, Glow, and Noise.
-    - All effects are strictly contained within the terminal viewport.
-- **Typography**:
-    - Support for any monospace font.
-    - Load fonts from Google Fonts URLs or direct web links.
-    - **Local Font Loading**: Select `.ttf` or `.woff2` files from your computer and use them instantly.
-- **Modern Terminal Features**: 
-    - Search (Ctrl+F), Web links, Ligatures, and Image support.
-    - Automatic resizing and refitting.
 
-## Development
+## Building & Development
 
-If you want to tinker with the code:
+If you want to tinker with the code or build it yourself:
 
-1. Install [Wails](https://wails.io/docs/gettingstarted/installation).
-2. Run `make dev` in the project root.
-3. To build a production binary, run `wails build`.
+1. Install [Go](https://go.dev/) and [Wails](https://wails.io/docs/gettingstarted/installation).
+2. Navigate to the `syscradle/` directory.
+3. **To develop:** Run `make dev` to launch the live-reloading environment.
+4. **To build natively:** Run `./build_all.sh` to clean, compile, and automatically generate a portable Linux **AppImage**. (You can also run `make appimage`).
 
 ## Credits
 
